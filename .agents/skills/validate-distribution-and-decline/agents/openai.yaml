@@ -1,0 +1,4 @@
+interface:
+  display_name: "Distribution and Decline Validation"
+  short_description: "Check score distributions and occupation decline rankings"
+  default_prompt: "Use $validate-distribution-and-decline to audit section 03 and the occupation decline chart, calculate independent references, and report evidence to the coordinating agent."
