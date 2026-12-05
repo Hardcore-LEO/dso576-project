@@ -41,7 +41,7 @@ flowchart LR
 
 Raw sources and the full cleaned dataset are not stored in Git. `data_pipeline/sample/` holds a small sample.
 
-## Priority score (v2.0)
+## Priority score
 
 ```mermaid
 flowchart LR
