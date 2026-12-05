@@ -1,0 +1,57 @@
+release,area_class,AREA,AREA_TITLE,OCC_CODE,OCC_TITLE,job_exposure,claude_usage_pct,TOT_EMP,A_MEAN,employment_change_pct,score_status,priority_score,global_rank
+May 2025,metropolitan,12540,"Bakersfield-Delano, CA",43-9061,"Office Clerks, General",0.4504,0.98,5500.0,46540.0,-6.0,Scored,85.63,114
+May 2025,metropolitan,31080,"Los Angeles-Long Beach-Anaheim, CA",43-2011,"Switchboard Operators, Including Answering Service",0.3863,0.06,2110.0,49520.0,-26.0,Scored,84.31,164
+May 2025,metropolitan,41740,"San Diego-Chula Vista-Carlsbad, CA",25-2022,"Middle School Teachers, Except Special and Career/Technical Education",0.2972,0.02,2310.0,84530.0,-0.4,Scored,84.12,170
+May 2025,metropolitan,40900,"Sacramento-Roseville-Folsom, CA",41-9022,Real Estate Sales Agents,0.2828,0.08,900.0,72190.0,1.7,Scored,76.32,699
+May 2025,metropolitan,41940,"San Jose-Sunnyvale-Santa Clara, CA",25-1081,"Education Teachers, Postsecondary",0.2621,0.01,430.0,130400.0,2.5,Scored,74.29,877
+May 2025,metropolitan,47300,"Visalia, CA",41-2011,Cashiers,0.0845999999999999,0.93,4110.0,36990.0,-6.5,Scored,73.82,932
+May 2025,metropolitan,41860,"San Francisco-Oakland-Fremont, CA",43-3071,Tellers,0.0231,0.02,2810.0,52150.0,-13.2,Scored,70.26,1322
+May 2025,metropolitan,37100,"Oxnard-Thousand Oaks-Ventura, CA",11-9199,"Managers, All Other",0.0685999999999999,0.15,1260.0,166990.0,4.9,Scored,70.05,1362
+May 2025,metropolitan,34900,"Napa, CA",43-4171,Receptionists and Information Clerks,0.4338,0.32,280.0,48950.0,-1.7,Scored,70.02,1366
+May 2025,metropolitan,42220,"Santa Rosa-Petaluma, CA",43-9021,Data Entry Keyers,0.6707,0.08,160.0,49230.0,-25.5,Scored,69.4,1426
+May 2025,metropolitan,44700,"Stockton-Lodi, CA",49-1011,"First-Line Supervisors of Mechanics, Installers, and Repairers",0.1015,0.02,980.0,95940.0,4.1,Scored,69.23,1441
+May 2025,metropolitan,40140,"Riverside-San Bernardino-Ontario, CA",11-9111,Medical and Health Services Managers,0.0659,0.05,6920.0,145450.0,24.2,Scored,67.77,1616
+May 2025,metropolitan,42200,"Santa Maria-Santa Barbara, CA",43-4081,"Hotel, Motel, and Resort Desk Clerks",0.1725,0.01,700.0,40890.0,1.8,Scored,66.35,1799
+May 2025,metropolitan,33700,"Modesto, CA",13-2052,Personal Financial Advisors,0.3504,0.28,110.0,132290.0,1.4,Scored,66.17,1823
+May 2025,metropolitan,20940,"El Centro, CA",13-2011,Accountants and Auditors,0.3478,0.11,300.0,84540.0,5.0,Scored,65.96,1863
+May 2025,metropolitan,23420,"Fresno, CA",25-1022,"Mathematical Science Teachers, Postsecondary",0.4305,0.01,100.0,132990.0,1.7,Scored,65.95,1865
+May 2025,metropolitan,46700,"Vallejo, CA",11-2022,Sales Managers,0.0433,0.14,680.0,131150.0,4.5,Scored,63.42,2232
+May 2025,metropolitan,17020,"Chico, CA",33-3051,Police and Sheriff's Patrol Officers,0.1234,0.0699999999999999,270.0,94650.0,3.5,Scored,62.81,2315
+May 2025,metropolitan,49700,"Yuba City, CA",33-3051,Police and Sheriff's Patrol Officers,0.1234,0.0699999999999999,240.0,89680.0,3.5,Scored,61.28,2557
+May 2025,metropolitan,42020,"San Luis Obispo-Paso Robles, CA",15-1242,Database Administrators,0.3315,0.1,60.0,127450.0,-0.1,Scored,61.22,2566
+May 2025,metropolitan,32900,"Merced, CA",49-1011,"First-Line Supervisors of Mechanics, Installers, and Repairers",0.1015,0.02,290.0,96150.0,4.1,Scored,61.02,2593
+May 2025,nonmetropolitan,0600007,North Valley-Northern Mountains Region of California nonmetropolitan area,33-3012,Correctional Officers and Jailers,0.0,0.24,990.0,91180.0,-7.4,Scored,60.72,2628
+May 2025,metropolitan,40900,"Sacramento-Roseville-Folsom, CA",43-6012,Legal Secretaries and Administrative Assistants,0.0,0.07,1610.0,64800.0,-5.2,Scored,59.34,2843
+May 2025,metropolitan,41500,"Salinas, CA",43-9022,Word Processors and Typists,0.2385,0.75,80.0,56580.0,-34.4,Scored,59.12,2875
+May 2025,metropolitan,41940,"San Jose-Sunnyvale-Santa Clara, CA",29-1215,Family Medicine Physicians,0.0,0.02,1120.0,281700.0,3.3,Scored,57.75,3132
+May 2025,metropolitan,31080,"Los Angeles-Long Beach-Anaheim, CA",43-5111,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",0.0,0.03,2220.0,45720.0,-4.8,Scored,56.77,3364
+May 2025,nonmetropolitan,0600003,North Coast Region of California nonmetropolitan area,31-9094,Medical Transcriptionists,0.6365,0.02,40.0,52320.0,-4.4,Scored,55.54,3645
+May 2025,metropolitan,42100,"Santa Cruz-Watsonville, CA",43-4071,File Clerks,0.1568,0.2,60.0,54560.0,-15.8,Scored,53.7,4061
+May 2025,metropolitan,42200,"Santa Maria-Santa Barbara, CA",17-3022,Civil Engineering Technologists and Technicians,0.0776,0.05,110.0,91920.0,3.2,Scored,52.26,4438
+May 2025,metropolitan,41860,"San Francisco-Oakland-Fremont, CA",27-1023,Floral Designers,0.0,0.02,580.0,52160.0,-5.6,Scored,51.92,4514
+May 2025,metropolitan,25260,"Hanford-Corcoran, CA",43-5061,"Production, Planning, and Expediting Clerks",0.0934,0.13,80.0,61910.0,-1.3,Scored,51.73,4563
+May 2025,metropolitan,44700,"Stockton-Lodi, CA",19-3041,Sociologists,0.3833,0.16,30.0,120950.0,3.8,Scored,51.58,4607
+May 2025,metropolitan,39820,"Redding, CA",11-9033,"Education Administrators, Postsecondary",0.0644,0.48,70.0,127230.0,1.8,Scored,51.33,4681
+May 2025,nonmetropolitan,0600006,Eastern Sierra-Mother Lode Region of California nonmetropolitan area,43-4031,"Court, Municipal, and License Clerks",0.102,0.18,100.0,63920.0,3.4,Scored,49.69,5132
+May 2025,metropolitan,41500,"Salinas, CA",29-1131,Veterinarians,0.0926,0.04,120.0,162530.0,9.4,Scored,49.38,5213
+May 2025,metropolitan,46700,"Vallejo, CA",15-1241,Computer Network Architects,0.1987,0.1,70.0,125800.0,7.7,Scored,48.36,5496
+May 2025,metropolitan,17020,"Chico, CA",43-4151,Order Clerks,0.0748,0.04,50.0,46230.0,-17.5,Scored,46.79,5920
+May 2025,metropolitan,47300,"Visalia, CA",35-3023,Fast Food and Counter Workers,0.0,0.01,4850.0,39750.0,5.8,Scored,46.52,5983
+May 2025,metropolitan,40140,"Riverside-San Bernardino-Ontario, CA",27-1025,Interior Designers,0.0,0.05,340.0,82060.0,2.7,Scored,46.5,5990
+May 2025,metropolitan,41740,"San Diego-Chula Vista-Carlsbad, CA",21-1023,Mental Health and Substance Abuse Social Workers,0.0,0.01,1030.0,84200.0,10.3,Scored,45.2,6302
+May 2025,metropolitan,37100,"Oxnard-Thousand Oaks-Ventura, CA",19-2099,"Physical Scientists, All Other",0.0379,0.09,50.0,129710.0,2.1,Scored,45.17,6311
+May 2025,metropolitan,12540,"Bakersfield-Delano, CA",53-7065,Stockers and Order Fillers,0.0,0.08,6190.0,42170.0,8.9,Scored,45.05,6343
+May 2025,metropolitan,33700,"Modesto, CA",41-2022,Parts Salespersons,0.0,0.12,510.0,47020.0,3.0,Scored,43.86,6648
+May 2025,metropolitan,42220,"Santa Rosa-Petaluma, CA",17-3027,Mechanical Engineering Technologists and Technicians,0.0683,0.18,30.0,86890.0,1.3,Scored,43.78,6675
+May 2025,metropolitan,32900,"Merced, CA",25-2012,"Kindergarten Teachers, Except Special Education",0.0,0.02,140.0,98880.0,-0.3,Scored,43.67,6698
+May 2025,metropolitan,39820,"Redding, CA",13-2082,Tax Preparers,0.1283,0.05,60.0,62010.0,4.7,Scored,43.37,6770
+May 2025,metropolitan,42020,"San Luis Obispo-Paso Robles, CA",17-2112,Industrial Engineers,0.0367,0.24,110.0,104500.0,12.4,Scored,40.5,7426
+May 2025,nonmetropolitan,0600003,North Coast Region of California nonmetropolitan area,43-6012,Legal Secretaries and Administrative Assistants,0.0,0.07,130.0,54300.0,-5.2,Scored,39.8,7567
+May 2025,metropolitan,42100,"Santa Cruz-Watsonville, CA",11-3121,Human Resources Managers,0.0,0.03,130.0,173040.0,5.5,Scored,37.15,8095
+May 2025,metropolitan,34900,"Napa, CA",21-1023,Mental Health and Substance Abuse Social Workers,0.0,0.01,230.0,91080.0,10.3,Scored,35.37,8428
+May 2025,metropolitan,20940,"El Centro, CA",29-1215,Family Medicine Physicians,0.0,0.02,60.0,209350.0,3.3,Scored,34.47,8586
+May 2025,metropolitan,49700,"Yuba City, CA",21-1093,Social and Human Service Assistants,0.0,0.05,270.0,56680.0,7.4,Scored,34.14,8655
+May 2025,metropolitan,23420,"Fresno, CA",47-2231,Solar Photovoltaic Installers,0.0,0.02,210.0,60170.0,36.5,Scored,29.53,9394
+May 2025,nonmetropolitan,0600007,North Valley-Northern Mountains Region of California nonmetropolitan area,21-1023,Mental Health and Substance Abuse Social Workers,0.0,0.01,60.0,77940.0,10.3,Scored,21.75,10194
+May 2025,metropolitan,25260,"Hanford-Corcoran, CA",35-9011,Dining Room and Cafeteria Attendants and Bartender Helpers,0.0,0.02,70.0,36880.0,5.3,Scored,20.44,10285
+May 2025,nonmetropolitan,0600006,Eastern Sierra-Mother Lode Region of California nonmetropolitan area,17-3011,Architectural and Civil Drafters,0.0,0.02,30.0,67240.0,5.2,Scored,20.0,10321
